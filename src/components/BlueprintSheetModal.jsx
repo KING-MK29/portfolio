@@ -382,8 +382,8 @@ export default function BlueprintSheetModal({ isOpen, onClose }) {
                     <span className="swatch-label">Black Denim</span>
                   </div>
                   <div className="swatch-item">
-                    <span className="swatch-color" style={{ background: '#D4FF00' }} />
-                    <span className="swatch-label">Acid Lime</span>
+                    <span className="swatch-color" style={{ background: '#0BA7C6' }} />
+                    <span className="swatch-label">Electric Cyan</span>
                   </div>
                 </div>
               </div>

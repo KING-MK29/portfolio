@@ -165,10 +165,10 @@ export default function HexagonCircuit() {
 
       // Tech Acid Lime & Silver pulse shades
       const colors = [
-        { primary: '#D4FF00', trailColor: 'rgba(212, 255, 0, 0.50)' },
-        { primary: '#E2FF33', trailColor: 'rgba(226, 255, 51, 0.50)' },
-        { primary: '#FFFFFF', trailColor: 'rgba(255, 255, 255, 0.45)' },
-        { primary: '#CCFF00', trailColor: 'rgba(204, 255, 0, 0.50)' },
+        { primary: '#0BA7C6', trailColor: 'rgba(11, 167, 198, 0.55)' }, // Electric Cyan Blue
+        { primary: '#38BDF8', trailColor: 'rgba(56, 189, 248, 0.55)' }, // Sky Light
+        { primary: '#0284C7', trailColor: 'rgba(2, 132, 199, 0.50)' }, // Deep Cerulean
+        { primary: '#7DD3FC', trailColor: 'rgba(125, 211, 252, 0.50)' }, // Cyan Soft
       ];
       const colorScheme = colors[Math.floor(Math.random() * colors.length)];
 
@@ -207,7 +207,7 @@ export default function HexagonCircuit() {
         ctx.moveTo(e.nodeA.x, e.nodeA.y);
         ctx.lineTo(e.nodeB.x, e.nodeB.y);
       }
-      ctx.strokeStyle = 'rgba(212, 255, 0, 0.12)';
+      ctx.strokeStyle = 'rgba(11, 167, 198, 0.08)';
       ctx.lineWidth = 1.0;
       ctx.shadowBlur = 0;
       ctx.stroke();

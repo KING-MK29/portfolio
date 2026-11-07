@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
 import {
-  FolderGit2,
   ExternalLink,
   Maximize2,
   TrendingUp,
@@ -30,16 +29,9 @@ export default function Projects() {
         <div className="container">
           {/* Section Header */}
           <div className="section-header">
-            <div className="section-tag">
-              <FolderGit2 size={14} />
-              <span>Engineering Portfolio</span>
-            </div>
             <h1 className="section-title">
               Featured <span className="text-copper">Projects</span>
             </h1>
-            <p className="section-subtitle">
-              Engineered systems solving latency bottlenecks, industrial quality control through computer vision, and high-throughput microservices.
-            </p>
 
             {/* Filter Navigation */}
             <div className="projects-filter-nav">

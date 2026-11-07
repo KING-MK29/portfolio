@@ -3,9 +3,6 @@ import {
   FileText,
   Download,
   ExternalLink,
-  GraduationCap,
-  Briefcase,
-  Terminal,
   ShieldCheck,
   ZoomIn,
   ChevronLeft,
@@ -53,16 +50,9 @@ export default function Resume() {
         <div className="container">
           {/* Section Header */}
           <div className="section-header">
-            <div className="section-tag">
-              <FileText size={14} />
-              <span>Curriculum Vitae</span>
-            </div>
             <h1 className="section-title">
               Professional <span className="text-copper">Resume</span>
             </h1>
-            <p className="section-subtitle">
-              Official 2-page curriculum vitae of Mukesh Kumaran M — Undergraduate Student in AI, Software Development & Cybersecurity.
-            </p>
           </div>
 
           {/* Clean Quick Action Bar */}
@@ -258,26 +248,6 @@ export default function Resume() {
                   <span>Back to Top</span>
                 </button>
               </div>
-            </div>
-          </div>
-
-          {/* Clean Key Highlights Strip Below the Sheets */}
-          <div className="resume-highlights-strip font-mono">
-            <div className="resume-highlight-pill">
-              <GraduationCap size={15} className="text-copper" />
-              <span>B.Tech AI & Data Science (2nd Year) • CGPA 6.5</span>
-            </div>
-            <div className="resume-highlight-pill">
-              <Briefcase size={15} className="text-copper" />
-              <span>Srinivasa Textiles & SIH Prahari</span>
-            </div>
-            <div className="resume-highlight-pill">
-              <ShieldCheck size={15} className="text-copper" />
-              <span>29+ Verified Industry Certifications</span>
-            </div>
-            <div className="resume-highlight-pill">
-              <Terminal size={15} className="text-copper" />
-              <span>Python, Java, C, MySQL & System Architecture</span>
             </div>
           </div>
 

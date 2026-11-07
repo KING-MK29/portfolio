@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { Mail, FolderGit2, ShieldCheck, Terminal } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
+import ConnectPlatforms from './ConnectPlatforms';
 import PageNav from './PageNav';
 
 export default function Hero() {
@@ -39,37 +40,6 @@ export default function Hero() {
     return () => clearTimeout(timer);
   }, [displayedText, isDeleting, currentRoleIndex, personal.typingRoles, typingSpeed]);
 
-  const renderProfileMedia = (extraClass = '') => (
-    <div className={`hero-media-wrapper ${extraClass}`}>
-      <div className="profile-frame-container">
-        <div className="profile-frame-glow" />
-
-        <div className="profile-frame">
-          <img
-            src={personal.photoUrl}
-            alt={personal.name}
-            className="profile-img"
-            onError={(e) => {
-              e.currentTarget.onerror = null;
-              e.currentTarget.src = personal.photoFallback;
-            }}
-          />
-        </div>
-
-        {/* Floating Verified Badge */}
-        <div className="profile-floating-badge" aria-label="AI and Data Science, Ramco Institute, 2025-2029">
-          <div className="floating-badge-icon">
-            <ShieldCheck size={18} className="text-copper" />
-          </div>
-          <div className="floating-badge-text">
-            <div className="floating-badge-title">AI & Data Science</div>
-            <div className="floating-badge-sub">Ramco Institute • 2025-2029</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  );
-
   return (
     <div className="page-wrapper home-page-view">
       <section id="home" className="hero-section">
@@ -81,17 +51,6 @@ export default function Hero() {
           <div className="hero-grid">
             {/* Left Column: Hero Content */}
             <div className="hero-content">
-              {/* Current Status Card — Sleek Cyber Luxury Live Status */}
-              <div className="hero-status-card">
-                <div className="status-card-text">
-                  <div className="status-card-meta font-mono">
-                    <span className="status-live-dot" />
-                    <span>CURRENT STATUS</span>
-                  </div>
-                  <span className="status-card-title">{personal.statusBadge}</span>
-                </div>
-              </div>
-
               {/* Main Title */}
               <h1 className="hero-title">
                 <span className="hero-greeting">Hi, I'm</span>
@@ -107,9 +66,6 @@ export default function Hero() {
                   <span className="typing-cursor" />
                 </div>
               </div>
-
-              {/* Mobile UI Only: Person Profile Image placed directly after Role */}
-              {renderProfileMedia('hero-media-mobile-only')}
 
               {/* Tagline Narrative */}
               <p className="hero-tagline">
@@ -135,6 +91,9 @@ export default function Hero() {
                 </Link>
               </div>
 
+              {/* Social Channels Strip */}
+              <ConnectPlatforms className="hero-socials-wrapper" showLabel={false} />
+
               {/* Quick Metrics Bar */}
               <div className="hero-metrics-strip">
                 {personal.stats.map((stat) => {
@@ -156,8 +115,35 @@ export default function Hero() {
               </div>
             </div>
 
-            {/* Desktop UI: Profile Portrait Photo in Right Column */}
-            {renderProfileMedia('hero-media-desktop-only')}
+            {/* Right Column: ONLY ONE Profile Photo in the entire DOM */}
+            <div className="hero-media-wrapper">
+              <div className="profile-frame-container">
+                <div className="profile-frame-glow" />
+
+                <div className="profile-frame">
+                  <img
+                    src={personal.photoUrl}
+                    alt={personal.name}
+                    className="profile-img"
+                    onError={(e) => {
+                      e.currentTarget.onerror = null;
+                      e.currentTarget.src = personal.photoFallback;
+                    }}
+                  />
+                </div>
+
+                {/* Floating Verified Badge */}
+                <div className="profile-floating-badge" aria-label="AI and Data Science, Ramco Institute, 2025-2029">
+                  <div className="floating-badge-icon">
+                    <ShieldCheck size={18} className="text-copper" />
+                  </div>
+                  <div className="floating-badge-text">
+                    <div className="floating-badge-title">AI & Data Science</div>
+                    <div className="floating-badge-sub">Ramco Institute • 2025-2029</div>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>

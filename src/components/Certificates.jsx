@@ -117,35 +117,9 @@ export default function Certificates() {
         <div className="container">
           {/* Section Header */}
           <div className="section-header cert-section-header">
-            <div className="section-tag cert-hero-tag">
-              <Award size={14} className="text-copper" />
-              <span>Verified Credentials & Honors</span>
-              <span className="cert-tag-pulse" />
-            </div>
             <h1 className="section-title">
               Certifications & <span className="text-copper">Achievements</span>
             </h1>
-            <p className="section-subtitle">
-              Chronological milestone record tracking verified credentials, national hackathon accomplishments, and machine learning specializations — arranged systematically by month.
-            </p>
-
-            {/* Quick Stats Ribbon */}
-            <div className="cert-stats-strip font-mono">
-              <div className="cert-stat-item">
-                <span className="cert-stat-val text-copper">{certificates.length}</span>
-                <span className="cert-stat-label">Official Credentials</span>
-              </div>
-              <div className="cert-stat-divider" />
-              <div className="cert-stat-item">
-                <span className="cert-stat-val text-lime">100%</span>
-                <span className="cert-stat-label">Authentic & Verified</span>
-              </div>
-              <div className="cert-stat-divider" />
-              <div className="cert-stat-item">
-                <span className="cert-stat-val text-amber">Mar 2026 — Oct 2026</span>
-                <span className="cert-stat-label">Timeline Range</span>
-              </div>
-            </div>
           </div>
 
           {/* Interactive Controls Bar: Filters, Month Sorting & View Switcher */}

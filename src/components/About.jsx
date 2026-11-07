@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { User, Award, CheckCircle2, GraduationCap, MapPin, Calendar, BookOpen } from 'lucide-react';
+import { Award, CheckCircle2, GraduationCap, MapPin, Calendar, BookOpen } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 import PageNav from './PageNav';
 
@@ -13,16 +13,9 @@ export default function About() {
         <div className="container">
           {/* Section Header */}
           <div className="section-header">
-            <div className="section-tag">
-              <User size={14} />
-              <span>Biography & Background</span>
-            </div>
             <h1 className="section-title">
               About <span className="text-copper">Me</span>
             </h1>
-            <p className="section-subtitle">
-              An engineering perspective focused on deterministic logic, resilient architecture, and real-world system optimization.
-            </p>
           </div>
 
           <div className="about-grid">

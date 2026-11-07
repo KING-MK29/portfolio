@@ -80,16 +80,9 @@ export default function Contact() {
         <div className="container">
           {/* Section Header */}
           <div className="section-header">
-            <div className="section-tag">
-              <Mail size={14} />
-              <span>Direct Communication</span>
-            </div>
             <h1 className="section-title">
               Get In <span className="text-copper">Touch</span>
             </h1>
-            <p className="section-subtitle">
-              Whether you have an internship opportunity, a software engineering project, or would like to discuss distributed systems architecture.
-            </p>
           </div>
 
           {/* Split 2-Column Layout */}
