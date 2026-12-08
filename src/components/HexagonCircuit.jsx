@@ -334,7 +334,7 @@ export default function HexagonCircuit() {
       }
 
       // Maintain active dot count
-      while (pulses.length < desiredCount) {
+      while (pulses.length < desiredCount && nodes.length > 0) {
         spawnPulse();
       }
 
