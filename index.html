@@ -8,6 +8,14 @@
   <meta name="description"
     content="Mukesh Kumaran M - Data Science Engineer & Backend Developer Portfolio. High-performance systems, distributed caching, and computer vision." />
   <meta name="theme-color" content="#0B0D10" />
+  <style>
+    html,
+    body {
+      background-color: #0B0D10;
+      color: #F1F4F8;
+      margin: 0;
+    }
+  </style>
 
   <!-- Google Fonts: Abril Fatface (Poster Serif), Bodoni Moda, Playfair Display, Plus Jakarta Sans & JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,6 +29,20 @@
 
 <body>
   <div id="root"></div>
+  <script>
+    if (window.location.protocol === 'file:') {
+      document.getElementById('root').innerHTML =
+        '<div style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;font-family:Plus Jakarta Sans,system-ui,sans-serif;background:#0B0D10;color:#F1F4F8;text-align:center;">' +
+        '<div style="max-width:520px;background:#13161B;border:1.5px solid #00D4FF;border-radius:16px;padding:32px 28px;box-shadow:0 16px 40px rgba(0,0,0,0.7);">' +
+        '<div style="display:inline-block;padding:6px 12px;border-radius:8px;border:1px solid #00D4FF;color:#00D4FF;font-family:JetBrains Mono,monospace;font-size:12px;font-weight:700;margin-bottom:16px;">VITE + REACT APP</div>' +
+        '<h1 style="font-size:22px;margin:0 0 12px 0;color:#FFFFFF;">Open via Local Server, Not file://</h1>' +
+        '<p style="color:#9DA8B6;font-size:14.5px;line-height:1.65;margin:0 0 20px 0;">Browsers block React/JSX ES modules when opening <code style="color:#00D4FF;">index.html</code> directly via <code style="color:#00D4FF;">file://</code>. Open the running Vite dev server instead:</p>' +
+        '<a href="http://localhost:5173/" style="display:inline-block;background:#00D4FF;color:#0B0D10;font-weight:800;text-decoration:none;padding:12px 24px;border-radius:10px;font-size:15px;">Open http://localhost:5173/</a>' +
+        '<p style="color:#9DA8B6;font-size:12.5px;margin:18px 0 0 0;">If the server is stopped, run <code style="color:#FFFFFF;">npm run dev</code> in this folder.</p>' +
+        '</div>' +
+        '</div>';
+    }
+  </script>
   <script type="module" src="/src/main.jsx"></script>
 </body>
 

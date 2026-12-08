@@ -3,7 +3,7 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig(({ mode }) => ({
-  base: mode === 'production' ? '/portfolio/' : '/',
+  base: mode === 'production' ? './' : '/',
   plugins: [react()],
   server: {
     host: true,

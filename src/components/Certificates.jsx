@@ -155,7 +155,7 @@ export default function Certificates() {
               >
                 <ArrowUpDown size={14} className="text-copper" />
                 <span>
-                  Month: {sortOrder === 'desc' ? 'Oct → Mar (Latest)' : 'Mar → Oct (Oldest)'}
+                  Month: {sortOrder === 'desc' ? 'Dec → Mar (Latest)' : 'Mar → Dec (Oldest)'}
                 </span>
               </button>
             </div>
@@ -397,6 +397,18 @@ export default function Certificates() {
                       >
                         <Eye size={16} />
                         <span>View Raw Image</span>
+                        <ExternalLink size={14} />
+                      </a>
+                    )}
+                    {selectedCert.verifyUrl && (
+                      <a
+                        href={selectedCert.verifyUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="btn btn-outline cert-modal-btn"
+                      >
+                        <ShieldCheck size={16} />
+                        <span>Verify on Credly</span>
                         <ExternalLink size={14} />
                       </a>
                     )}

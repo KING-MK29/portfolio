@@ -36,7 +36,7 @@ export const portfolioData = {
     ],
     stats: [
       { id: "projects", label: "Client & Team Projects", value: "02", link: "/projects" },
-      { id: "credentials", label: "Verified Credentials", value: "06+", link: "/certificates" },
+      { id: "credentials", label: "Verified Credentials", value: "08+", link: "/certificates" },
       { id: "languages", label: "Core Languages", value: "Python, C++, Java", link: "/skills" }
     ],
     coreValues: [
@@ -168,6 +168,34 @@ export const portfolioData = {
   ],
 
   certificates: [
+    {
+      id: "cert-celonis-rising-star-technical",
+      title: "Process Intelligence Rising Star - Technical",
+      issuer: "Celonis Academy • Celonis SL",
+      month: "DEC 2026",
+      date: "December 3, 2026",
+      status: "Academic Intermediate Credential",
+      serialNumber: "0650de3a-398d-4047-9f00-acde47a61cc2",
+      verifyUrl: "https://www.credly.com/badges/0650de3a-398d-4047-9f00-acde47a61cc2",
+      pdfUrl: getAssetUrl('/assets/celonis_process_intelligence_rising_star_technical.pdf'),
+      imageUrl: getAssetUrl('/assets/celonis_process_intelligence_rising_star_technical.jpg'),
+      description: "Awarded by Celonis Academy to Mukesh Kumaran M for demonstrating both theoretical and applied foundations of Process Intelligence, performing high-level tasks with Celonis Views, writing PQL queries, and building and refining Data Pipelines and Process Data Models.",
+      skills: ["Process Intelligence", "Celonis Views", "PQL Queries", "Data Pipeline", "Process Data Model"]
+    },
+    {
+      id: "cert-celonis-process-intelligence-fundamentals",
+      title: "Process Intelligence Fundamentals",
+      issuer: "Celonis Academy • Celonis SL",
+      month: "NOV 2026",
+      date: "November 30, 2026",
+      status: "Foundational Credential",
+      serialNumber: "c8059374-0f92-414e-9528-b0f9943c6ae8",
+      verifyUrl: "https://www.credly.com/badges/c8059374-0f92-414e-9528-b0f9943c6ae8",
+      pdfUrl: getAssetUrl('/assets/celonis_process_intelligence_fundamentals.pdf'),
+      imageUrl: getAssetUrl('/assets/celonis_process_intelligence_fundamentals.jpg'),
+      description: "Awarded by Celonis Academy to Mukesh Kumaran M for mastering the science of Process Intelligence inside Celonis Views, analyzing process data, and identifying operational value opportunities.",
+      skills: ["Process Intelligence", "Celonis Views", "Process Data Analysis", "Value Discovery"]
+    },
     {
       id: "cert-ml-python",
       title: "Explore Machine Learning using Python",
